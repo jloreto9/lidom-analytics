@@ -1017,10 +1017,10 @@
       },
       "jerseyNumber": "67",
       "position": {
-        "code": "O",
-        "name": "Outfield",
-        "type": "Outfielder",
-        "abbreviation": "OF"
+        "code": "4",
+        "name": "Second Base",
+        "type": "Infielder",
+        "abbreviation": "2B"
       },
       "status": {
         "code": "A",
